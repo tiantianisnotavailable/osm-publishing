@@ -1,0 +1,8 @@
+OSM Publishing 网站文件夹
+
+index.html  网页本身（一般不用改）
+data.js     所有书的信息（加书、改文字在这里）
+images/     所有图片（封面、封底、内页）
+
+预览：双击 index.html 就能在浏览器里看。
+改完后用 GitHub Desktop 点 Commit，再点 Push，一两分钟后线上更新。
